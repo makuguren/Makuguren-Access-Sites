@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* ── Brand / Accent ── */
+  --accent: #FF6B00;
+  --accent-light: #FF8C38;
+  --accent-dark: #CC5500;
+  --gold: #FFB000;
+  --yellow: #FFD34D;
+
+  /* ── Accent Alpha Variants ── */
+  --accent-4: rgba(255, 107, 0, 0.04);
+  --accent-6: rgba(255, 107, 0, 0.06);
+  --accent-8: rgba(255, 107, 0, 0.08);
+  --accent-10: rgba(255, 107, 0, 0.1);
+  --accent-dim: rgba(255, 107, 0, 0.12);
+  --accent-15: rgba(255, 107, 0, 0.15);
+  --accent-20: rgba(255, 107, 0, 0.2);
+  --accent-30: rgba(255, 107, 0, 0.3);
+  --accent-glow: rgba(255, 107, 0, 0.4);
+
+  /* ── Status ── */
+  --danger: #EF4444;
+  --danger-10: rgba(239, 68, 68, 0.1);
+  --danger-15: rgba(239, 68, 68, 0.15);
+  --success: #4CAF50;
+
+  /* ── Backgrounds ── */
+  --bg-primary: #0A0A0A;
+  --bg-card: #141414;
+  --bg-elevated: #1A1A1A;
+  --bg-card-hover: #1C1C1C;
+
+  /* ── Text ── */
+  --text: #F0F0F0;
+  --text-secondary: #A0A0A0;
+  --text-muted: #555555;
+
+  /* ── Borders ── */
+  --border: #252525;
+  --border-light: #333333;
+
+  /* ── Base ── */
+  --black: #000000;
+  --white: #FFFFFF;
+
+  /* ── White Alpha Overlays ── */
+  --white-1: rgba(255, 255, 255, 0.015);
+  --white-2: rgba(255, 255, 255, 0.02);
+  --white-3: rgba(255, 255, 255, 0.03);
+  --white-5: rgba(255, 255, 255, 0.05);
+
+  /* ── Dark Overlays / Shadows ── */
+  --overlay-dark: rgba(10, 10, 10, 0.5);
+  --shadow-heavy: rgba(0, 0, 0, 0.4);
+
+  /* ── Typography ── */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* ── Glass ── */
+  --glass-bg: rgba(20, 20, 20, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-blur: 20px;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-primary);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ── Custom Scrollbar ── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent-dark);
+  border-radius: 999px;
+  border: 2px solid var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent-dark) var(--bg-primary);
+}
